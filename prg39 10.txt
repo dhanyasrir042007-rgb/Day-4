@@ -1,0 +1,29 @@
+import java.util.*;
+public class Main
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc= new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+int a=1;
+int arr[][][]= new int[no][no][no];
+for(int k=0; k<no ;k++) 
+    {
+      System.out.println("Matrix:"+k);
+for(int i=0;i<no;i++){
+  for(int j=0;j<no;j++)
+  {
+    
+    arr[i][j][k]=a++;
+    System.out.print(arr[i][j][k]+" ");
+
+    }
+    System.out.println(" ");
+  }
+  System.out.println("\n");
+}
+
+}
+}
